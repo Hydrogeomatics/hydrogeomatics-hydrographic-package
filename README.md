@@ -37,6 +37,21 @@ This is an early community release extracted from a larger single-file applicati
 
 Embedded geographic reference datasets and protected map resources are excluded from the public distribution. The Indus reference-data editor and tide/astronomy module are disabled because their datasets have not been cleared for public distribution. No operational survey data is bundled.
 
+## Separate Pakistan Tides & Astronomy product 1.2.0
+
+[Windows EXE, standalone Python source, build documentation and complete 2026 PDF](https://github.com/Hydrogeomatics/hydrogeomatics-hydrographic-package/releases/tag/pakistan-tides-v1.2.0).
+Gizri Creek loads by default; the 26-entry catalogue includes nine supplied harmonic models.
+Daily graphs support current-time/cursor readings, red HW/LW markers, m/cm units and a
+monthly calendar. Daily tables have a configurable interval, defaulting to ten minutes.
+The map interpolates simultaneous predictions along adjacent station links and shows
+the endpoint values and weights. Absolute common-datum mode requires verified offsets.
+
+The single annual PDF contains 1,197 pages, hourly heights, monthly high/low-water tables,
+astronomy, full harmonic details and four daily curves per page. These are experimental
+predictions from historical 2002 constants, requiring independent operational validation.
+This is a separately supplied desktop product; the older modular public edition retains
+its existing reference-data exclusions and disabled tide/astronomy module.
+
 ## Separate sonar equipment trial v4
 
 [Windows EXE, single-file Python source, setup guides and validation reports](https://github.com/Hydrogeomatics/hydrogeomatics-hydrographic-package/releases/tag/sonar-equipment-trial-v4). Independent engineering evaluation, including the Actisense NGX/NGT binary USB navigation/depth driver. Simulated tests passed; no physical gateway or sonar has been tested. The proposed SL3-over-TCP receiver requires a cooperating test bridge. Native StructureScan Ethernet, live SL3 generation and live 3D decoding are not implemented or verified. This is separate from the hydrographic package below.
