@@ -9,6 +9,13 @@ HYDROGEOMATICS brings survey planning, hydrographic data handling, mapping, proc
 
 **Our aim: make everyday hydrographic workflows easier to understand, reproduce, and extend.**
 
+## Video introduction
+
+[Watch the three-minute HYDROGEOMATICS introduction in English and Urdu](https://www.youtube.com/watch?v=JQ-E8DII8TU). The video presents the company's documented survey history, field photographs, the Python open-source package and a browser-workspace demonstration using synthetic example data.
+
+[Visit the Hydrogeomatics website](https://www.hydrogeomatics.com.pk/) for downloads, project information and contact details.
+
+
 ## Why this project exists
 
 Hydrographic work brings together instruments, positioning, coordinate systems, water levels, file formats, and quality checks. Moving between those steps can be difficult, especially when learning the subject or connecting tools from different vendors.
